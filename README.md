@@ -1,5 +1,7 @@
 # magpie-mistral-middleware
 
+![magpie-mistral-middleware：把客户端回放的 assistant 内容块补上 type，让 Mistral 不再返回 422；右侧是同一段消息改写前后的对比](assets/readme/hero.svg)
+
 Magpie 网关中间件：修 Mistral 的 422。
 
 ## 问题
